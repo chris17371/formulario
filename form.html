@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/form.css">
+    <title>Encuesta de trabajo</title>
+</head>
+<body>
+    <div class="box">
+        <form action="miFormulario" onsubmit="return manejarEnvio(event)">
+            <label for="nombre">Nombre</label><br>
+            <input type="text" id="nombre" name="nombre"><br>
+            <span id="errorNombre">El nombre es obligatorio</span>
+            
+            <label for="apellido">Apellido</label><br>
+            <input type="text" id="apellido" name="apellido"><br>
+            <span id="errorApellido">El apellido es obligatorio</span>
+            
+            <label for="email">Email</label><br>
+            <input type="email" id="email" name="email"><br>
+            <span id="errorEmail">El email es obligatorio</span>
+
+            <label for="edad">Edad</label><br>
+            <input type="number" id="edad" name="edad"><br>
+            <span id="errorEdad">La edad es obligatorio</span>
+
+            <label for="direccion">Direccion</label><br>
+            <input type="text" id="direccion" name="direccion"><br>
+            <span id="errorDireccion">La direccion es obligatorio</span>
+            
+            <label for="telefono">telefono</label><br>
+            <input type="tel" id="telefono" name="telefono"><br>
+            <span id="errorTelefono">EL telefono es obligatorio</span>
+            
+            <input type="submit" value="Enviar">
+            <input type="reset" value="Limpiar">
+        </form>
+
+        <div id="mensajeExito" class="exito">
+            !¡Formulario enviado con éxito!
+        </div></div>
+
+    <script src="js/form.js"></script>
+
+</body>
+</html>
